@@ -11,6 +11,7 @@
 
 ### Then also install the following libraries:
 [U8g2lib](https://github.com/olikraus/u8g2) (Also available in Arduino IDE Library Manager)
+
 [ESP32WebServer](https://github.com/Pedroalbuquerque/ESP32WebServer) 
 
 [See how to install Github library in Arduino IDE](https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries)
