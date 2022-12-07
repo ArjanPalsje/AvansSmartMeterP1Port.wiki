@@ -1,10 +1,15 @@
 # Welcome to the AvansSmartMeterP1Port wiki!
 ## Components needed:
 -ESP-32 Devkit V1
+
 -SD card module
+
 -P1 port to DuPont connector ([I used this one](https://www.tinytronics.nl/shop/en/cables-and-connectors/cables-and-adapters/ethernet-and-telephone/rj12-to-6-pins-dupont-jumper-adapter))
+
 -SDD1306 128x64 I2C OLED 
+
 - 1kΩ resistor
+
 - 10Ω resistor
 
 ### Make sure you have installed the ESP32 in the Arduino IDE board manager, [see here how to do it](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/)
