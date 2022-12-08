@@ -19,7 +19,7 @@
 
 [ESP32WebServer](https://github.com/Pedroalbuquerque/ESP32WebServer) 
 
-[See how to install Github library in Arduino IDE](https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries)
+[See how to install Github library in Arduino IDE](https://wiki.seeedstudio.com/How_to_install_Arduino_Library/#:~:text=Since%20you%20have%20downloaded%20the,the%20library%20is%20installed%20successfully.)
 
 ## The schematic:
 ![image](https://user-images.githubusercontent.com/57322350/206286635-1f368e45-3b3f-46b9-a8f1-eda5dc5cadbf.png)
