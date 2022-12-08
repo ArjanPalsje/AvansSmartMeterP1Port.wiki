@@ -24,4 +24,8 @@
 ## The schematic:
 ![image](https://user-images.githubusercontent.com/57322350/206286635-1f368e45-3b3f-46b9-a8f1-eda5dc5cadbf.png)
 
+# Uploading the code
+Download the INO files and open them in the Arduino IDE, select 'ESP32 Dev Module' in the Tools->Boards settings
+
+Now click upload
 
